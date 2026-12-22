@@ -1,0 +1,35 @@
+{
+  "id": "tile-map-maker",
+  "title": "Tile Map Maker",
+  "description": "Paint top-down JRPG style maps directly on the canvas from spritesheets on a square grid. Pick tile folders (subfolders included) with Foundry's file picker, draw, erase, rotate and flip tiles, and work in layers.",
+  "version": "0.6.0",
+  "authors": [
+    {
+      "name": "NotMe"
+    }
+  ],
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14"
+  },
+  "esmodules": [
+    "scripts/main.mjs"
+  ],
+  "styles": [
+    "styles/tile-map-maker.css"
+  ],
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    }
+  ],
+  "url": "https://github.com/NotMeCalypso/tile-map-maker",
+  "manifest": "https://github.com/NotMeCalypso/tile-map-maker/releases/latest/download/module.json",
+  "download": "https://github.com/NotMeCalypso/tile-map-maker/releases/download/v0.6.0/tile-map-maker-0.6.0.zip",
+  "bugs": "https://github.com/NotMeCalypso/tile-map-maker/issues",
+  "changelog": "https://github.com/NotMeCalypso/tile-map-maker/blob/main/CHANGELOG.md",
+  "readme": "https://github.com/NotMeCalypso/tile-map-maker/blob/main/README.md",
+  "license": "https://github.com/NotMeCalypso/tile-map-maker/blob/main/LICENSE"
+}
